@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Reyhan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+        }
+
+        * { margin:0; padding:0; box-sizing:border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            background: rgba(15,23,42,0.9);
+            padding: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        section { padding: 100px 20px; text-align:center; }
+
+        .hero {
+            height: 100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+        }
+
+        .hero span { color: var(--accent); }
+
+        .btn {
+            margin-top:20px;
+            padding:10px 25px;
+            background: var(--accent);
+            border:none;
+            color:white;
+            border-radius:5px;
+        }
+
+        .grid {
+            display:flex;
+            gap:20px;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+
+        .card {
+            background: var(--card);
+            padding:20px;
+            border-radius:10px;
+            width:250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow:0 0 15px cyan;
+        }
+
+        .card a {
+            display:inline-block;
+            margin-top:10px;
+            color: var(--accent);
+            text-decoration:none;
+        }
+
+        footer {
+            text-align:center;
+            padding:20px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h3>&lt;Portfolio Reyhan&gt;</h3>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <p style="color: var(--accent);">// Halo, saya</p>
+    <h1>Reyhan <span>Abiyu Dzaki</span></h1>
+    <p>Student & Gaming UI Enthusiast</p>
+    <button class="btn">Explore</button>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+        <div class="card">
+            <h3>Tools</h3>
+            <p>GitHub, Figma</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>🕌 Web Jadwal Sholat Masjid</h3>
+            <p>Website jadwal sholat online untuk masjid.</p>
+            <a href="https://reyhan7063.github.io/jadwalsolat/" target="_blank">Lihat Project</a>
+        </div>
+
+        <div class="card">
+            <h3>📚 Sistem Perpustakaan</h3>
+            <p>Website manajemen buku dan peminjaman.</p>
+            <a href="#" target="_blank">Lihat Project</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: dzakiodo@gmail.com</p>
+    <p>Phone: 0878 6356 6082</p>
+</section>
+
+<footer>
+    <p>© 2026 Reyhan Abiyu Dzaki</p>
+</footer>
+
+</body>
+</html>
